@@ -1,0 +1,8 @@
+ADVANCED TOPICS (75--90)
+
+1; Decorators.
+2; Generators & Iterators.
+3; Lambda, Map, Filters, Reduce.
+4; Error Handling (Custom Exceptions).
+5; Working With APIs (using requests).
+6; Introduction to Dataabase( sqlite3 or SQLAlchemy)

@@ -1,0 +1,6 @@
+PRACTICE PROJECTS & PROBLEM SOLVING (90--100)
+
+1; Basic Projects (Calculator, To-Do List, Contact Book)
+2; Competitive Programming ( with sites like leetcode, hackerRank)
+3; real-world Projects (APIs, Data Analysis, Web Scraping)
+4; Learn Famework ( Like Flask for web, Pandas For Data, Django)

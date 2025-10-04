@@ -1,0 +1,7 @@
+OBJECTED-ORIENTED PROGRAMMING (40-60)
+
+1; Classes & Objects.
+2; __init__Method.
+3; Methods & attributes.
+4; Polymorphism.
+5; encapsulation.

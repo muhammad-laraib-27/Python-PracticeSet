@@ -1,0 +1,6 @@
+DATA STRUCTURE (20--40)
+
+1; Lists, Tuples, Sets, Dictionaries.
+2; List Comprehensions.
+3; String Manipulation.
+4; Basics Of File Handling( open(), read(), write(), etc ).

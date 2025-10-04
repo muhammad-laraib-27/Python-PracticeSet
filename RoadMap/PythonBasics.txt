@@ -1,0 +1,9 @@
+BASICS OF PYTHON (0--20)
+
+1; Introduction of Python
+2; Variables & DataType
+3; Input/Output
+4; Operators (Arithmetics, Comparisons, Logicals)
+5; Conditional Statements (if, else, elif)
+6; Loops (While loop, For loop)
+7; Basics of Error Handling (Try, Except, Exceptionals)

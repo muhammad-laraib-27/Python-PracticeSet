@@ -1,0 +1,23 @@
+_______________________________________________________VARIABLES AND DATATYPE_____________________________________________________________________________________
+
+VARIABLES;
+          Variables is a name's of memory locations given by ourself. Variables is used to store data on memory. It is helpful to track our Data on memory
+          during we are writing a code.It's store constant values.
+
+DATATYPES;
+          Datatypes are the types of Data. In which define in which form our data store in a memory locations.
+          There are following Datatypes used in Python Language.
+
+          1; Integers
+                     Integer dataType is use to store cast all integers value in python programs. For example; 28, 3838, 3238738,-3333, +2323 etc.
+          2; Strings
+                     Strings dataType is use to store and cast all string values in python program. For example; "Laraib", "Kamran", "Saqib" etc. These all are
+                     string values.
+          3; Boolean
+                     Boolean Datatype is use to store the value something ture or false.
+          4; Float
+                     Float DataType is use to store numeric value same as integersbut it store also a it's "decimal point' after the number which is usually
+                     comes when 2 number divide by each other without there table number. For example 4/5, 10/6, etc.       
+          5; Null
+                    This Datatype use when u need empty space in program. Null basically nothing. Obviously it is nothing that"s why it's name is Null.
+                    
